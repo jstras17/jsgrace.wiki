@@ -1,54 +1,53 @@
-# Sardinia — May 4 — Beaches & Agriturismo
+# 🏖️ May 4 – Beaches & Agriturismo
 
-**The classic Sardinia day: crystal water, white sand, and a memorable farm dinner.**
+## ✨ Goal
+Crystal water, white sand, and the best farm dinner in Sardinia
 
 ---
 
-## Schedule
+### ☀️ Day Plan
 
 | Time | Plan |
 |------|------|
-| Morning | Drive to Spiaggia del Principe |
-| Midday | Move to Capriccioli Beach |
-| Afternoon | Back to hotel — pool or rest |
-| Evening | Agriturismo dinner |
+| Morning | 🏖️ Spiaggia del Principe |
+| Midday | 🏖️ Capriccioli Beach |
+| Afternoon | Hotel pool / rest |
+| Evening | 🍷 Agriturismo dinner |
 
 ---
 
-## Beaches
+### 🏖️ Beaches
 
-### Spiaggia del Principe
-One of the most beautiful beaches in Costa Smeralda. Turquoise water, soft white sand, surrounded by granite boulders.
+**Spiaggia del Principe**
+One of the most beautiful beaches in Costa Smeralda — turquoise water, white sand, granite boulders.
 - Go early — fills up by midday
-- No umbrellas/chairs for rent — bring your own or arrive early for spots
 - ~15 min drive from Porto Cervo
 
-### Capriccioli Beach
-More sheltered and less crowded. Great for snorkeling. Two small coves.
+**Capriccioli Beach**
+More sheltered, less crowded, great for snorkeling — two small coves.
 - Arrive by 11 AM for a good spot
 - Small beach bar on site
 
 ---
 
-## Evening: Agriturismo Dinner
+### 🍷 Evening: Agriturismo Dinner
 
-Tonight is the best night for the full agriturismo experience — the night before La Maddalena (early departure) is less ideal.
+Best night for the full agriturismo experience — night before La Maddalena means an early start.
 
-**Agriturismo Nuraghe Mannu** or similar — traditional Sardinian farm dining:
+**Agriturismo Nuraghe Mannu** (or similar) — traditional Sardinian farm dining:
 - Fixed multi-course meal
-- Local wine, pork, pecorino, fresh pasta
+- Local wine, roast pork, pecorino, fresh pasta
 - Rustic, authentic, unforgettable
 
 **Book in advance.**
 
 ---
 
-## Tips
-
-- Start at Principe, move to Capriccioli as it fills
+## ⚠️ Tips
 - Bring snorkel gear — the water is exceptional
-- Dress for dinner — agriturismi fill early
+- Start at Principe, move to Capriccioli as crowds build
+- Early-ish bedtime — La Maddalena departs at 10:00 AM (leave by 8:30)
 
 ---
 
-[← May 3](Sardinia-May-3-Arrival) | [May 5 →](Sardinia-May-5-La-Maddalena)
+[← 🌴 May 3](Sardinia-May-3-Arrival) | [May 5 → La Maddalena ⛵](Sardinia-May-5-La-Maddalena)

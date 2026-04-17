@@ -1,20 +1,21 @@
-# Sardinia — May 3 — Arrival
+# 🌴 May 3 – Arrival in Sardinia
 
-**Fly into Olbia, drive to Porto Cervo, begin the trip.**
+## ✨ Goal
+Land in Olbia, pick up the car, reach Porto Cervo — begin the trip
 
 ---
 
-## Flight
+### ✈️ Flight
 
 | | |
 |---|---|
-| **Flight** | British Airways (LHR → OLB) |
-| **Departure** | 7:00 AM from Heathrow |
-| **Arrival** | Olbia Costa Smeralda Airport |
+| **Flight** | British Airways LHR → OLB |
+| **Departure** | **7:00 AM** from Heathrow |
+| **Class** | First Class |
 
 ---
 
-## Schedule
+### ☀️ Day Plan
 
 | Time | Plan |
 |------|------|
@@ -27,28 +28,25 @@
 
 ---
 
-## Drive: Olbia → Porto Cervo
-
-~35 minutes via SS125. Pick up the rental car at the airport and head north along the coast.
+### 🚗 Drive: Olbia → Porto Cervo
+~35 min via SS125 — scenic coastal road heading north
 
 ---
 
-## Porto Cervo
-
-One of the most exclusive marina towns on the Mediterranean. Base for the next 4 nights.
+### 🛥️ Porto Cervo
+One of the most exclusive marina towns on the Mediterranean — base for 4 nights.
 
 - Stroll the Piazzetta and marina
-- Explore the waterfront shops and yachts
+- Watch the superyachts
 - Relax — big days ahead
 
 ---
 
-## Tips
-
+## ⚠️ Tips
 - Arrive, breathe, don't over-plan
 - Light dinner — save appetite for tomorrow's agriturismo
-- Narrow roads in Porto Cervo — drive slowly
+- Narrow roads in town — drive slowly
 
 ---
 
-[← London](London-May-2) | [May 4 →](Sardinia-May-4-Beaches)
+[← 🇬🇧 London](London-May-2) | [May 4 → Beaches 🏖️](Sardinia-May-4-Beaches)
