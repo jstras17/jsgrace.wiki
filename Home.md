@@ -1,6 +1,10 @@
-# Jason & Grace — Sardinia & Paris 2026
+# Sardinia & Paris 2026
 
 **May 1 – May 11, 2026**
+
+---
+
+**[Full Trip Overview →](Sardinia-Trip-Overview)**
 
 ---
 
