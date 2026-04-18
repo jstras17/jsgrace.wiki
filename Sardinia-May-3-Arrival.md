@@ -24,7 +24,7 @@ Land in Olbia, pick up the car, reach Porto Cervo — begin the trip
 | ~12:00 PM | Pick up rental car |
 | ~12:35 PM | Drive to Porto Cervo (~35 min) |
 | Afternoon | Check in, relax, decompress |
-| Evening | Light dinner at the marina |
+| Evening | 🥂 Light dinner at the marina |
 
 ---
 

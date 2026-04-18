@@ -35,7 +35,7 @@ Night one of two back-to-back Paris concerts.
 
 - Australian electronic band — massive live production
 - Get there early — doors open 1–1.5 hrs before showtime
-- Grab a simple dinner near the venue beforehand
+- 🥂 Grab a simple dinner near the venue beforehand
 
 ---
 

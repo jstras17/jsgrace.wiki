@@ -12,7 +12,7 @@ Leave NYC, get to the house, decompress
 | Morning | Check out of NYC hotel |
 | Midday | Drive / transit to NJ |
 | Afternoon | Check in / settle at house |
-| Evening | Home-cooked meal or local takeout — relaxed night |
+| Evening | 🥂 Home-cooked meal or local takeout — relaxed night |
 
 ---
 

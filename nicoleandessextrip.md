@@ -53,7 +53,7 @@
 - Daytime: Relax / light activities
 - Evening:
   - 🎟️ Broadway Show (primary planned event)
-  - Dinner before or after show
+  - 🥂 Dinner before or after show
 
 ---
 

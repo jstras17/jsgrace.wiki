@@ -245,7 +245,7 @@ https://maps.google.com/?q=Cala+Gonone+to+Olbia
 
 - Beaches + boats  
 - Mountains + hiking  
-- Sunset dining  
-- Paris nightlife  
+- Sunset dining 🥂  
+- Paris nightlife 🥂  
 
 ---

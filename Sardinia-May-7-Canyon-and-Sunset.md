@@ -46,7 +46,7 @@ One of Europe's deepest gorges — walls rise over 500 meters. Wild, dramatic, u
 | ⏰ Reservation | **7:30 PM** |
 | 🌅 Sunset | **~8:20 PM** |
 | 📍 Setting | Cliffside terrace above the sea |
-| 🍽️ Menu | Pane carasau, prosciutto, roast suckling pig, local cheeses, mirto |
+| 🍽️ Menu | 🥂 Pane carasau, prosciutto, roast suckling pig, local cheeses, mirto |
 
 A working farm carved into the Supramonte mountains above the Gulf of Orosei. Golden hour here is extraordinary.
 

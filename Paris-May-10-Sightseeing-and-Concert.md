@@ -30,7 +30,7 @@ Pont Alexandre III → Île de la Cité — stunning riverside stretch.
 **🏘️ Le Marais (4th arrondissement)**
 Paris's most charming neighborhood:
 - **Place des Vosges** — oldest planned square in Paris
-- **Marché des Enfants Rouges** — Paris's oldest covered market, best lunch in the city
+- **Marché des Enfants Rouges** — Paris's oldest covered market, best lunch in the city 🥂
 - Boutiques, galleries, Jewish quarter
 
 ---

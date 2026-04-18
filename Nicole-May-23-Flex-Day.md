@@ -18,7 +18,7 @@ Open day — shore, city, or chill
 
 ## ⚠️ Tips
 - Jersey Shore is best on a clear day — check weather
-- Asbury Park has great food + music scene beyond the beach
+- 🥂 Asbury Park has great food + music scene beyond the beach
 
 ---
 

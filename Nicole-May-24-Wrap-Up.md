@@ -11,7 +11,7 @@ Final full day — relaxed, pack, enjoy last moments
 |------|------|
 | Morning | Brunch |
 | Afternoon | Light activities, last local spots |
-| Evening | Farewell dinner |
+| Evening | 🥂 Farewell dinner |
 | Night | Pack / prep for departure |
 
 ---

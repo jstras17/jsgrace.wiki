@@ -21,8 +21,8 @@ The main NYC event — Broadway show
 ---
 
 ### 🍽️ Dinner
-- Pre-show dinner near the theater (~5:30–6:30 PM recommended)
-- Post-show drinks or dessert in Hell's Kitchen
+- 🥂 Pre-show dinner near the theater (~5:30–6:30 PM recommended)
+- 🥂 Post-show drinks or dessert in Hell's Kitchen
 
 ---
 

@@ -36,7 +36,7 @@ Best night for the full agriturismo experience — night before La Maddalena mea
 
 **Agriturismo Nuraghe Mannu** (or similar) — traditional Sardinian farm dining:
 - Fixed multi-course meal
-- Local wine, roast pork, pecorino, fresh pasta
+- 🥂 Local wine, roast pork, pecorino, fresh pasta
 - Rustic, authentic, unforgettable
 
 **Book in advance.**

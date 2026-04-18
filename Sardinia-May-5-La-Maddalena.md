@@ -25,7 +25,7 @@ Full-day catamaran through the La Maddalena archipelago — one of the trip high
 | All day | Islands, snorkeling, swimming, lunch on board |
 | ~5:00 PM | Return to Palau |
 | ~5:45 PM | Drive back to Porto Cervo |
-| Evening | Relaxed dinner |
+| Evening | 🥂 Relaxed dinner |
 
 ---
 

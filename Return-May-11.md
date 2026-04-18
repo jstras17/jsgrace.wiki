@@ -23,7 +23,7 @@ Easy morning departure — Business Class all the way home
 | ~9:00 AM | Check out |
 | ~9:30 AM | Depart for CDG (45–60 min) |
 | ~10:30 AM | Arrive CDG — check in + security |
-| 10:30–12:00 PM | ☕ Business Class lounge |
+| 10:30–12:00 PM | ☕🥂 Business Class lounge |
 | **12:30 PM** | ✈️ Depart Paris |
 | ~3:00 PM | Arrive Newark |
 

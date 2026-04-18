@@ -17,7 +17,7 @@ Low-key day — explore locally, rest, enjoy NJ
 ---
 
 ### 🌙 Night
-- Relaxed dinner — saving energy for Philly tomorrow
+- 🥂 Relaxed dinner — saving energy for Philly tomorrow
 
 ---
 

@@ -26,7 +26,7 @@ Morning boat through the most stunning coastline in Sardinia, then drive to Olbi
 | ~4:30 PM | Return to port |
 | ~4:45 PM | Load up car |
 | ~6:15 PM | Arrive Olbia — check in Delta Hotel |
-| Evening | Easy dinner in Olbia |
+| Evening | 🥂 Easy dinner in Olbia |
 
 ---
 

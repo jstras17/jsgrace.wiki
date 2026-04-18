@@ -26,7 +26,7 @@ Paddington → Hyde Park → Buckingham Palace → Westminster
 ---
 
 ### 🍽️ Dinner
-- Casual pub or nearby restaurant — nothing heavy
+- 🥂 Casual pub or nearby restaurant — nothing heavy
 
 ---
 

@@ -10,7 +10,7 @@ First full day in the city — hit the highlights
 | Area | Options |
 |------|---------|
 | 🌳 Central Park | Morning stroll, Bethesda Fountain |
-| 🛍️ SoHo / West Village | Brunch, shopping, street art |
+| 🛍️ SoHo / West Village 🥂 | Brunch, shopping, street art |
 | 🌉 Brooklyn | DUMBO, Williamsburg, Brooklyn Bridge |
 
 ---
@@ -23,7 +23,7 @@ First full day in the city — hit the highlights
 ---
 
 ### 🍽️ Dinner
-- West Village or SoHo — plenty of great options
+- West Village 🥂 or SoHo — plenty of great options
 
 ---
 

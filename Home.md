@@ -7,7 +7,7 @@
 
 - ⛵ La Maddalena Catamaran (May 5)
 - 🏞️ Gorropu Canyon Hike (May 7)
-- 🌅 Cliffside Sunset Dinner at Codula Fuili (May 7)
+- 🌅 Cliffside Sunset Dinner at Codula Fuili 🥂 (May 7)
 - 🌊 Cala Gonone Gulf of Orosei Boat Day (May 8)
 - 🎶 Rufus Du Sol Concerts — May 9 & 10, Paris
 - ✈️ Premium Cabin Flights Throughout
@@ -32,7 +32,7 @@
 |------|------|-------|
 | May 1 | Depart EWR ✈️ | Overnight flight |
 | May 2 | [[London-May-2\|🇬🇧 London]] | Early night |
-| May 3 | [[Sardinia-May-3-Arrival\|🌴 Arrive Sardinia]] | Marina dinner |
+| May 3 | [[Sardinia-May-3-Arrival\|🌴 Arrive Sardinia]] | Marina dinner 🥂 |
 | May 4 | [[Sardinia-May-4-Beaches\|🏖️ Beaches]] | Agriturismo 🍷 |
 | May 5 | [[Sardinia-May-5-La-Maddalena\|⛵ La Maddalena]] | Relax |
 | May 6 | [[Sardinia-May-6-Flex-Day\|🌿 Flex Day]] | Porto Cervo dinner |
@@ -83,5 +83,5 @@
 
 - 🏖️ Beaches + boats
 - 🏔️ Mountains + hiking
-- 🌅 Sunset dining
-- 🎶 Paris nightlife
+- 🌅 Sunset dining 🥂
+- 🎶 Paris nightlife 🥂
