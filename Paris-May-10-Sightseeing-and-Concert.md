@@ -9,13 +9,14 @@ Full Paris day — Eiffel, Seine, Le Marais — capped by the final Rufus concer
 
 | Time | Plan |
 |------|------|
-| Morning | Slow start — coffee, croissant ☕ |
-| 10:00 AM | 🗼 Eiffel Tower area |
-| 11:30 AM | 🌊 Seine walk |
-| 1:00 PM | 🥐 Lunch in Le Marais |
-| Afternoon | Le Marais — galleries, shops, Marché des Enfants Rouges |
-| Evening | 🍽️ Dinner near the venue |
-| Night | 🎶 Rufus Du Sol — Night Two |
+| 9:00 AM | ☕ Breakfast at Les Caryatides (hotel restaurant) |
+| 10:00 AM | 🗼 Eiffel Tower — Champ de Mars walk |
+| 11:30 AM | 🌊 Seine walk — Pont Alexandre III → Île de la Cité |
+| 1:00 PM | 🥐 Lunch at Marché des Enfants Rouges, Le Marais |
+| 2:30 PM | 🏘️ Le Marais — Place des Vosges, galleries, boutiques |
+| 5:00 PM | 🏨 Return to hotel — freshen up |
+| 6:30 PM | 🍽️ Dinner in Montmartre before Night Two |
+| ~8:00 PM | 🎶 Adidas Arena — Rufus Du Sol Night Two |
 
 ---
 
@@ -23,19 +24,34 @@ Full Paris day — Eiffel, Seine, Le Marais — capped by the final Rufus concer
 
 **🗼 Eiffel Tower**
 Morning is best — fewer crowds, beautiful light. Walk the Champ de Mars.
+> Book tickets in advance if going up — sells out fast.
 
 **🌊 Seine Walk**
-Pont Alexandre III → Île de la Cité — stunning riverside stretch.
+Pont Alexandre III → Île de la Cité — one of the most beautiful stretches in the city.
 
 **🏘️ Le Marais (4th arrondissement)**
-Paris's most charming neighborhood:
+- **Marché des Enfants Rouges** — Paris's oldest covered market, perfect lunch 🥂
 - **Place des Vosges** — oldest planned square in Paris
-- **Marché des Enfants Rouges** — Paris's oldest covered market, best lunch in the city 🥂
 - Boutiques, galleries, Jewish quarter
 
 ---
 
+### 🍽️ Pre-Concert Dinner — Montmartre
+
+Montmartre sits between Le Marais and Adidas Arena — ideal for Night Two dinner.
+
+- **L'Olivier** — classic French at the foot of Montmartre
+- **Sacré-Cœur area** — dozens of bistros, grab a table with a view before heading down to the venue
+- Allow ~30 min travel from Montmartre to Adidas Arena (Porte de la Chapelle)
+
+---
+
 ### 🎶 Rufus Du Sol — Night Two
+
+| | |
+|---|---|
+| **Venue** | Adidas Arena, Porte de la Chapelle (18e) |
+| **Capacity** | 12,000 |
 
 Second and final night. Soak it in — the trip wraps up tomorrow.
 
