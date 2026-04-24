@@ -15,6 +15,21 @@ Fly to Paris, check in, and catch night one of Rufus Du Sol
 
 ---
 
+### 🏨 Hotel Alfred Sommier
+
+| | |
+|---|---|
+| **Address** | 20 Rue de l'Arcade, Paris 8e |
+| **Check-in** | 3:00 PM |
+| **Check-out** | 12:00 PM (May 11) |
+| **Style** | 5-star historic hôtel particulier (mansion) |
+| **Restaurant** | Les Caryatides — à la carte + bar |
+| **Perks** | Garden, terrace, library, gym, concierge, valet parking |
+
+> Centrally located near Madeleine and Galeries Lafayette — great base for both concert nights and May 10 sightseeing.
+
+---
+
 ### ☀️ Day Plan
 
 | Time | Plan |
