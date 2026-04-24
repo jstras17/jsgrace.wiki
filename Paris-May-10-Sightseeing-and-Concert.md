@@ -64,4 +64,20 @@ Second and final night. Soak it in — the trip wraps up tomorrow.
 
 ---
 
+### 🍷 Wine Shops
+
+**Legrand Filles et Fils**
+The one with the indoor area out the back — wine shop tucked inside Galerie Vivienne, a stunning 19th-century glass-roofed covered passage. The Comptoir de Dégustation restaurant spreads tables into the arcade itself.
+- 📍 1 Rue de la Banque, 75002 (inside Galerie Vivienne)
+- 🚇 Bourse (Line 3) or Pyramides (Lines 7/14)
+- 350+ winemakers, champagne, spirits, gourmet goods
+
+**Lavinia**
+Largest wine shop in Paris — 6,500 wines across 3 floors from 30+ countries. Wine bar with 180 wines by the glass at retail prices (no markup). 3 min walk from Hotel Alfred Sommier.
+- 📍 [3 Boulevard de la Madeleine, 75001](https://www.lavinia.com/fr-fr/)
+- 🕙 Mon–Sat 10 AM–8:30 PM | Wine bar 4–9 PM
+- Non-EU residents: 12% tax rebate on purchases over €180
+
+---
+
 [← 🎶 May 9](Paris-May-9-Arrival-and-Concert) | [May 11 → Fly Home ✈️](Return-May-11)
