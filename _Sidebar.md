@@ -1,5 +1,6 @@
 ## 🇮🇹🇫🇷 Sardinia & Paris
 * [[Home|🏠 Overview]]
+* [[Sardinia-Trip-Overview|📋 Full Trip Overview]]
 * [[London-May-2|🇬🇧 May 2 – London]]
 * [[Sardinia-May-3-Arrival|🌴 May 3 – Arrival]]
 * [[Sardinia-May-4-Beaches|🏖️ May 4 – Beaches]]
